@@ -1,8 +1,8 @@
 {
   "com.abhibrowser": {
-    "latestVersion": "1.0.1",
+    "latestVersion": "1.0.3",
     "playStoreUrl": "https://play.google.com/store/apps/details?id=com.abhibrowser",
-    "releaseNotes": "🚀 Faster browsing\n✨ Improved UI\n🐞 Bug fixes"
+    "releaseNotes": "Fixed bugs in history, bookmarks and downloads\nBetter private browsing\nSupport for the latest Android version"
   },
   "com.abhipdfmanagement": {
     "latestVersion": "1.0.0",
